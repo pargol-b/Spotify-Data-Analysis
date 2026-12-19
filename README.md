@@ -1,5 +1,5 @@
 # Spotify Data Analysis | 2025–2026
-[View Dashboard (PDF)](Spotify_Streaming_Analysis_2025_2026 (1).pdf)
+[View Dashboard (PDF)](Spotify_Streaming_Analysis_2025_2026%20%281%29.pdf)
 
 ## Project Overview
 This project explores and compares Spotify streaming data from 2025 and 2026 using Power BI.
